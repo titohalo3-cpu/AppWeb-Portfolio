@@ -419,6 +419,10 @@ a:focus-visible,button:focus-visible{
 .cap-shop{background:linear-gradient(135deg,#1f6f5c,#0e3a30);font-size:20px;}
 .cap-dbd{background:linear-gradient(135deg,#6b1414,#2a0a0a);font-size:20px;}
 .cap-aoc{background:linear-gradient(135deg,#2a2a30,#0b0b0d);color:#ffc2cb;font-size:20px;}
+.cap-museo{background:linear-gradient(135deg,#3a2f26,#120d0a);color:#e9e1d1;font-size:20px;}
+.cap-kanso{background:linear-gradient(135deg,#2d3557,#151a2e);color:#f2ead8;font-size:20px;}
+.cap-amp{background:linear-gradient(135deg,#c3002f,#5c0016);font-size:20px;}
+.cap-maybuy{background:linear-gradient(135deg,#5b2bd6,#2a1170);font-size:20px;}
 .entry-foot{margin-top:10px;display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;}
 
 .lang .capsule{background:var(--c);color:var(--fg,#fff);}
