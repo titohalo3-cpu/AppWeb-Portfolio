@@ -100,7 +100,7 @@ const EN = {
   proj_note: '8 projects',
   p8_cap: '3D GALLERY',
   p8_desc: 'Walkable 3D gallery built with Three.js: a hallway with 41 Dead by Daylight killers on pedestals, each with its own spotlight and plaque. You can explore it with the mouse, keyboard or touch and inspect every figure up close.',
-  p8_status: 'Live on GitHub Pages',
+  p8_status: '<span class="beta-tag">Beta</span> Live on GitHub Pages',
   p7_cap: 'ANIME LOG',
   p7_desc: 'Personal log of the anime series and films I have watched: cover, title, rating and, when a series has several, each season with its own rating. Data is stored in Supabase.',
   p7_status: 'Live on GitHub Pages',
