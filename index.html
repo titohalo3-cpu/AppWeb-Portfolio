@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Seguridad: CSP y referrer. Los hashes son los del script en línea del tema (con saltos LF y CRLF); si se cambia ese script, hay que recalcularlo. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-u/UrFOMZQnMWkFH9Mc8GCsuBQ85hUHFpbVbq8xJLO6s=' 'sha256-EIQ/abj3xmgZcny++SQqi0GXz+zH5G4GMFdIdemqz8g='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pablo López Cárdenas | Portfolio</title>
 <meta name="description" content="Portfolio de Pablo López Cárdenas, estudiante de Desarrollo de Aplicaciones Web en Madrid.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -553,6 +556,6 @@
   </main>
 </div>
 
-<script src="js.js?v=5"></script>
+<script src="js.js?v=5" defer></script>
 </body>
 </html>
