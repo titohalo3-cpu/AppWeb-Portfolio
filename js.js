@@ -102,7 +102,7 @@ const EN = {
   p12_status: 'Live on GitHub Pages',
   p11_desc: 'Spanish guide to The Binding of Isaac: Rebirth: 341 items with full detail pages, trinkets, cards, pills, bosses, characters, floors, rooms, builds and synergies, with a search for everything and quick filters. Made to keep open on your phone while you play.',
   p11_status: 'Live on GitHub Pages',
-  p10_desc: 'PowerShell launcher for the Microsoft Store version of Spotify. Every update moves Spotify to a new folder and wipes the Spicetify patches; the new shortcut fixes the path and reapplies them in the background before opening Spotify.',
+  p10_desc: 'PowerShell scripts for the Microsoft Store version of Spotify, which only loads Spicetify when launched with a special flag. A background watcher notices every time Spotify opens without it, from the taskbar or the Start menu, and reopens it patched, reapplying the patches if the Store has updated it.',
   p10_status: 'Code on GitHub',
   p9_desc: 'Python scripts that decrypt The Binding of Isaac .a archives and put the Rebirth sounds where Repentance looks for them when Afterbirth is missing. Missing sounds dropped from 220 to 127, but the broken graphics can only be fixed by buying the DLC.',
   p9_status: 'Code on GitHub',
